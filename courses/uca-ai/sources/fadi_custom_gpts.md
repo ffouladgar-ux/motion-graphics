@@ -26,3 +26,14 @@ Every bot carries a disclaimer: inspired by the publicly available work of [pers
 | 8 | Handyman | Diego Sternhaus | Mercedes-Benz master engineers | Mercedes repair mentor | https://chatgpt.com/g/g-6880fb69e9bc81919a82d920d79510af-diego-sternhaus |
 | 9 | Handyman | Elie Stahlreiter | BMW master engineers | BMW repair mentor | https://chatgpt.com/g/g-6886b754b4888191b38d8324e62741d8-elie-stahlreiter |
 | 10 | Handyman | Ibrahim Pistonneau | Renault engineers | Renault repair mentor | https://chatgpt.com/g/g-6886e40f2bcc8191bf2d9d3e6bb6a379-ibrahim-pistonneau |
+
+## Book-to-skill (Day 3, Part 2), given by Fadi
+
+https://github.com/virgiliojr94/book-to-skill (MIT licence for the converter; it does not cover the books you process). From its README (checked 14 Nov 2026):
+
+- Turns a book, a document folder or a set of sources into one agent skill: `SKILL.md` (core mental models + chapter index, ~4,000 tokens), one file per chapter loaded on demand, `glossary.md`, `patterns.md`, `cheatsheet.md`.
+- Install: `npx skills add virgiliojr94/book-to-skill`, or `git clone https://github.com/virgiliojr94/book-to-skill.git ~/.claude/skills/book-to-skill`. Check extractors: `python3 scripts/extract.py --check`.
+- Use: `/book-to-skill ./my-book.pdf`, then ask `/my-book <question>`.
+- Inputs: PDF, EPUB, DOCX, HTML, RTF, TXT, Markdown, reStructuredText, AsciiDoc (MOBI/AZW need Calibre). Scanned PDFs need OCR first (`ocrmypdf`).
+- Works with agent tools that read SKILL.md: Claude Code, Codex, GitHub Copilot CLI, Amp, Hermes Agent, OpenCode, OpenClaw. Not claude.ai in the browser. Needs Python 3.
+- Can publish the skill to GitHub, private by default.
